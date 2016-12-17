@@ -1,5 +1,3 @@
-Finally, you need [wkhtmltopdf](http://wkhtmltopdf.org/) installed for PDF generation
-to work.
 On Debian/Ubuntu-based systems you can install it using the following:
 
     $ sudo apt-get install wkhtmltopdf
