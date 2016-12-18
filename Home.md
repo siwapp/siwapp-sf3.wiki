@@ -1,1 +1,8 @@
 Welcome to the siwapp-sf3 wiki!
+
+* [Installation](/siwapp/siwapp-sf3/wiki/Installation)
+  * [wkhtmltopdf](/siwapp/siwapp-sf3/wiki/wkhtmltopdf)
+  * [The web folder](/siwapp/siwapp-sf3/wiki/The-web-folder)
+* [Templates](/siwapp/siwapp-sf3/wiki/Templates)
+  * [Invoice print/pdf](/siwapp/siwapp-sf3/wiki/wkhtmltopdf)
+  * [Estimate print/pdf](/siwapp/siwapp-sf3/wiki/wkhtmltopdf)
