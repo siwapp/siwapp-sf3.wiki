@@ -25,3 +25,6 @@ or check [this](https://symfony.com/doc/current/book/installation.html#book-inst
 Finally, you need [wkhtmltopdf](http://wkhtmltopdf.org/) installed for PDF generation
 to work.
 See [here](https://github.com/siwapp/siwapp-sf3/wiki/wkhtmltopdf) for installation instructions.
+
+When you are done you can check `/config.php` or `/web/config.php` to make sure that 
+everything in your enviroment is ok.
