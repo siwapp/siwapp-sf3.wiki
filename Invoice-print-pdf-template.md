@@ -1,4 +1,4 @@
-# Available variables:
+## Available variables:
 * App:
  - app.request.locale
 * Settings:
