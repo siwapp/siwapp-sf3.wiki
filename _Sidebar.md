@@ -7,3 +7,4 @@
   * [Invoice print/pdf](/siwapp/siwapp-sf3/wiki/Invoice-print-pdf-template)
   * [Estimate print/pdf](/siwapp/siwapp-sf3/wiki/Estimate-print-pdf-template)
 * [Interface language/locale](/siwapp/siwapp-sf3/wiki/Interface-language)
+* [Commands & scripts](/siwapp/siwapp-sf3/wiki/Scripts-and-commands)
