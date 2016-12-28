@@ -6,3 +6,4 @@ Welcome to the siwapp-sf3 wiki!
 * [Templates](/siwapp/siwapp-sf3/wiki/The-templates)
   * [Invoice print/pdf](/siwapp/siwapp-sf3/wiki/Invoice-print-pdf-template)
   * [Estimate print/pdf](/siwapp/siwapp-sf3/wiki/Estimate-print-pdf-template)
+* [Interface language/locale](/siwapp/siwapp-sf3/wiki/Interface-language)
