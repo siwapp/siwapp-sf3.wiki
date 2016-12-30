@@ -1,5 +1,8 @@
 Welcome to the siwapp-sf3 wiki!
 
+There is a demo website running on http://siwapp-sf3.rootatwc.com/
+The credentials of the admin user can be found in the installation docs. Read on!
+
 * [Installation](/siwapp/siwapp-sf3/wiki/Installation)
   * [wkhtmltopdf](/siwapp/siwapp-sf3/wiki/wkhtmltopdf)
   * [The web folder](/siwapp/siwapp-sf3/wiki/The-web-folder)
