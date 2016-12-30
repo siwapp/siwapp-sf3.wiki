@@ -15,4 +15,10 @@ if you required the 64bit one, or
 
     "%kernel.root_dir%/../vendor/bin/wkhtmltopdf-i386"
 
-for the 32bit and then upload siwapp to your host.
+for the 32bit.
+
+Make sure to clear caches after that:
+
+    $ php bin/console cache:clear --env=prod
+
+Then you can upload siwapp to your host.
