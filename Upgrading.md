@@ -1,4 +1,4 @@
-### From v0.4.x
+### From v0.4.x to v1.*
 
 Replace the DB_* values with the one of your old database and then run:
 
