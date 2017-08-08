@@ -18,4 +18,4 @@ Add the following to your app/config/config.yml
 under the `fos_user:` section.
 
 And run the following: (make sure to backup your database first!)
-    php bin/console doctrine:schema:update --force
+    $ php bin/console doctrine:schema:update --force
