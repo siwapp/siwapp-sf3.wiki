@@ -8,3 +8,14 @@ Replace the DB_* values with the one of your old database and then, from the roo
 ### From v1.0.* to v1.0.*
 
 Download the new release, extract its content, then replace the old `/src` folder in your server, with the new one.
+
+### From v1.0.* to v1.1.*
+
+Add the following to your app/config/config.yml
+    from_email:
+        address: "webmaster@example.com"
+        sender_name: "webmaster"
+under the `fos_user:` section.
+
+And run the following: (make sure to backup your database first!)
+    php bin/console doctrine:schema:update --force
