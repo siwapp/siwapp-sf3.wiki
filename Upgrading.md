@@ -11,14 +11,17 @@ Download the new release, extract its content, then replace the old `/src` folde
 
 ### From v1.0.* to v1.1.*
 
-Add the following to your app/config/config.yml
+1. Add the following to your app/config/config.yml
 
     from_email:
         address: "webmaster@example.com"
         sender_name: "webmaster"
 
-under the `fos_user:` section.
+    under the `fos_user:` section.
 
-And run the following: (make sure to backup your database first!)
+2. Download the new release, extract its content, then replace the old `/src` folder in your server, with the new one.
 
+2. Run the following (make sure to backup your database first!):
+
+    $ composer update
     $ php bin/console doctrine:schema:update --force
