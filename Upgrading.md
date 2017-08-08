@@ -13,9 +13,9 @@ Download the new release, extract its content, then replace the old `/src` folde
 
 1. Add the following to your app/config/config.yml
 
-    from_email:
-        address: "webmaster@example.com"
-        sender_name: "webmaster"
+        from_email:
+            address: "webmaster@example.com"
+            sender_name: "webmaster"
 
     under the `fos_user:` section.
 
@@ -23,5 +23,5 @@ Download the new release, extract its content, then replace the old `/src` folde
 
 2. Run the following (make sure to backup your database first!):
 
-    $ composer update
-    $ php bin/console doctrine:schema:update --force
+        $ composer update
+        $ php bin/console doctrine:schema:update --force
