@@ -19,9 +19,11 @@ Download the new release, extract its content, then replace the old `/src` folde
 
     under the `fos_user:` section.
 
-2. Download the new release, extract its content, then replace the old `/src` folder in your server, with the new one.
+2. Download the new release, extract its content, then replace 
+   * the old `/src` folder in your server, with the new one.
+   * the old composer.json & composer.lock with the new one.
 
 2. Run the following (make sure to backup your database first!):
 
-        $ composer update
+        $ composer install
         $ php bin/console doctrine:schema:update --force
