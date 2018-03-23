@@ -20,7 +20,7 @@ Make sure that the `var/` and `web/uploads` folders are writable by the webserve
     $ sudo chown www-data:www-data -R var/
     $ sudo chown www-data:www-data -R web/uploads
 
-or check [this](https://symfony.com/doc/current/setup/file_permissions.html).
+or check [this](https://symfony.com/doc/3.4/setup/file_permissions.html).
 
 Finally, you need [wkhtmltopdf](http://wkhtmltopdf.org/) installed for PDF generation
 to work.
