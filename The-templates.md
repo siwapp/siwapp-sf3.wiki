@@ -5,5 +5,5 @@ cache:
 
     $ php bin/console cache:clear --env=prod
 
-The above applies to [any template](https://symfony.com/doc/current/book/templating.html#overriding-bundle-templates),
+The above applies to [any template](https://symfony.com/doc/3.4/templating.html),
 (probably the print and email ones are those that you are more insterested to).
