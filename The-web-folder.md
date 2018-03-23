@@ -1,6 +1,6 @@
 The `/web` sub-folder is supposed to be the document root of your website. You should point the document root of your virtual host to it.
 
-If you do not have access to the virtual host configuration you can do something like this; https://symfony.com/doc/current/configuration/override_dir_structure.html#override-the-web-directory
+If you do not have access to the virtual host configuration you can do something like this; https://symfony.com/doc/3.4/configuration/override_dir_structure.html#override-the-web-directory
 
 1. Rename the folder according to your control panel / shared host naming conventions, 
 2. Then use this folder as your website root.
